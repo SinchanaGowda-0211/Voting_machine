@@ -82,9 +82,9 @@ module tb_voting_machine;
         // Display results
         #10;
 
-        $display("--------------------------------");
+       
         $display("       VOTING MACHINE RESULTS   ");
-        $display("--------------------------------");
+       
 
         $display("Candidate A: %0d votes", count_A);
         $display("Candidate B: %0d votes", count_B);
@@ -112,7 +112,7 @@ module tb_voting_machine;
         else
             $display("RESET TEST FAILED");
 
-        $display("--------------------------------");
+       
 
         $finish;
     end
